@@ -3,5 +3,13 @@
 <title>Alignment Blog (narrated)</title><link>https://alignment.anthropic.com/</link>
 <description>Private text-to-speech narration of the Anthropic Alignment Science blog.</description>
 <language>en-gb</language><itunes:block>yes</itunes:block>
-
+<itunes:author>Alignment blog, narrated</itunes:author>
+<itunes:image href="https://archiemcm234.github.io/alignment-pod-feed/mvYhb7hR5nk3VyrIXtxPg4zmwkX-EMcO/cover.jpg"/>
+<image><url>https://archiemcm234.github.io/alignment-pod-feed/mvYhb7hR5nk3VyrIXtxPg4zmwkX-EMcO/cover.jpg</url><title>Alignment Blog (narrated)</title><link>https://alignment.anthropic.com/</link></image>
+<item><title>Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams</title>
+<description>Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams (narrated from https://alignment.anthropic.com/2026/worse-together/)</description>
+<link>https://alignment.anthropic.com/2026/worse-together/</link><guid isPermaLink="false">1a06788c2101</guid>
+<pubDate>Tue, 08 Dec 2026 23:36:24 -0000</pubDate>
+<enclosure url="https://archiemcm234.github.io/alignment-pod-feed/mvYhb7hR5nk3VyrIXtxPg4zmwkX-EMcO/1a06788c2101.mp3" length="6637656" type="audio/mpeg"/>
+<itunes:duration>870</itunes:duration></item>
 </channel></rss>
