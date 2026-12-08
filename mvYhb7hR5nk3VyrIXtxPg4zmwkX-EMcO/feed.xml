@@ -3,10 +3,5 @@
 <title>Alignment Blog (narrated)</title><link>https://alignment.anthropic.com/</link>
 <description>Private text-to-speech narration of the Anthropic Alignment Science blog.</description>
 <language>en-gb</language><itunes:block>yes</itunes:block>
-<item><title>Test: Wont vs Cant</title>
-<description>Test: Wont vs Cant (narrated from https://alignment.anthropic.com/2025/wont-vs-cant/)</description>
-<link>https://alignment.anthropic.com/2025/wont-vs-cant/</link><guid isPermaLink="false">test</guid>
-<pubDate>Mon, 08 Dec 2025 21:40:00 -0000</pubDate>
-<enclosure url="https://archiemcm234.github.io/alignment-pod-feed/mvYhb7hR5nk3VyrIXtxPg4zmwkX-EMcO/test.mp3" length="611232" type="audio/mpeg"/>
-<itunes:duration>90</itunes:duration></item>
+
 </channel></rss>
