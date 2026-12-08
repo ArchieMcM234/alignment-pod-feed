@@ -6,6 +6,12 @@
 <itunes:author>Alignment blog, narrated</itunes:author>
 <itunes:image href="https://archiemcm234.github.io/alignment-pod-feed/mvYhb7hR5nk3VyrIXtxPg4zmwkX-EMcO/cover.jpg"/>
 <image><url>https://archiemcm234.github.io/alignment-pod-feed/mvYhb7hR5nk3VyrIXtxPg4zmwkX-EMcO/cover.jpg</url><title>Alignment Blog (narrated)</title><link>https://alignment.anthropic.com/</link></image>
+<item><title>Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect</title>
+<description>Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect (narrated from https://alignment.anthropic.com/2026/homeopathic-learning/)</description>
+<link>https://alignment.anthropic.com/2026/homeopathic-learning/</link><guid isPermaLink="false">8d028163c420</guid>
+<pubDate>Tue, 08 Dec 2026 23:52:07 -0000</pubDate>
+<enclosure url="https://archiemcm234.github.io/alignment-pod-feed/mvYhb7hR5nk3VyrIXtxPg4zmwkX-EMcO/8d028163c420.mp3" length="5650344" type="audio/mpeg"/>
+<itunes:duration>719</itunes:duration></item>
 <item><title>Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams</title>
 <description>Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams (narrated from https://alignment.anthropic.com/2026/worse-together/)</description>
 <link>https://alignment.anthropic.com/2026/worse-together/</link><guid isPermaLink="false">1a06788c2101</guid>
